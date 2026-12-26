@@ -1,6 +1,6 @@
 # Part 17: CAD & Product Design (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `3D CAD`, `FreeCAD / Tinkercad`, `3D Printing`, `Slicing`, `Tolerances`, `Fillets & Ribs`, `ESP Enclosure & DFM`, এবং `Parametric CAD & Mechanisms` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `3D CAD`, `FreeCAD / Tinkercad`, `3D Printing`, `Slicing`, `Tolerances`, `Fillets & Ribs`, `ESP Enclosure & DFM`, `Parametric CAD & Mechanisms`, এবং `Multi-Part Assemblies, BOM & Technical Drawings` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -10,3 +10,4 @@
 - **Lesson 04:** [Fillets, Ribs ও Fasteners — হালকা পার্ট দ্বিগুণ শক্তিশালী করার বিজ্ঞান](04-assemblies-and-strength/lesson-04-structural-strength-fillets-ribs-and-fasteners.md) | [অডিও স্ক্রিপ্ট](04-assemblies-and-strength/lesson-04-audio-script.txt)
 - **Lesson 05:** [ESP Enclosure ডিজাইন, Waterproofing ও DFM](05-enclosures-and-manufacturing/lesson-05-esp-enclosure-design-waterproofing-and-dfm.md) | [অডিও স্ক্রিপ্ট](05-enclosures-and-manufacturing/lesson-05-audio-script.txt)
 - **Lesson 06:** [Parametric CAD, Gears ও Print-in-Place Hinges](06-parametric-and-motion-design/lesson-06-parametric-cad-gears-hinges-and-print-in-place.md) | [অডিও স্ক্রিপ্ট](06-parametric-and-motion-design/lesson-06-audio-script.txt)
+- **Lesson 07:** [Multi-Part Assemblies, Bill of Materials (BOM), Exploded Views ও Technical Drawings](07-assemblies-and-technical-drawings/lesson-07-multi-part-assemblies-bom-and-technical-drawings.md) | [অডিও স্ক্রিপ্ট](07-assemblies-and-technical-drawings/lesson-07-audio-script.txt)
