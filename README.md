@@ -1,6 +1,6 @@
 # Part 17: CAD & Product Design (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `3D CAD`, `FreeCAD / Tinkercad`, `3D Printing`, `Slicing`, `Tolerances`, `Fillets & Ribs`, `ESP Enclosure & DFM`, `Parametric CAD & Mechanisms`, `Multi-Part Assemblies, BOM & Technical Drawings`, `FEA Stress Simulation, CNC, Sheet Metal & Injection Molding`, `Ergonomics, Surface Modeling, Reverse Engineering & Product Rendering`, এবং `GD&T, Tolerance Stack-Up, Thermal-Mechanical Design & Hardware Certification` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `3D CAD`, `FreeCAD / Tinkercad`, `3D Printing`, `Slicing`, `Tolerances`, `Fillets & Ribs`, `ESP Enclosure & DFM`, `Parametric CAD & Mechanisms`, `Multi-Part Assemblies, BOM & Technical Drawings`, `FEA Stress Simulation, CNC, Sheet Metal & Injection Molding`, `Ergonomics, Surface Modeling, Reverse Engineering & Product Rendering`, `GD&T, Tolerance Stack-Up, Thermal-Mechanical Design & Hardware Certification`, এবং `Generative Design, Topology Optimization & Carbon Fiber Composites` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -14,3 +14,4 @@
 - **Lesson 08:** [FEA Stress Simulation, CNC, Sheet Metal ও Injection Molding — প্রোটোটাইপ থেকে ফ্যাক্টরি প্রোডাকশন](08-fea-simulation-and-manufacturing/lesson-08-fea-stress-simulation-sheet-metal-cnc-and-injection-molding.md) | [অডিও স্ক্রিপ্ট](08-fea-simulation-and-manufacturing/lesson-08-audio-script.txt)
 - **Lesson 09:** [Ergonomics, Surface Modeling, Reverse Engineering ও Product Rendering](09-surface-modeling-ergonomics-and-rendering/lesson-09-ergonomics-surface-modeling-reverse-engineering-and-photorealistic-rendering.md) | [অডিও স্ক্রিপ্ট](09-surface-modeling-ergonomics-and-rendering/lesson-09-audio-script.txt)
 - **Lesson 10:** [GD&T, Tolerance Stack-Up, Thermal-Mechanical Design ও Hardware Certification (IP67/CE/FCC) — প্রোটোটাইপকে বিশ্বমানের পণ্যে রূপান্তরের বিজ্ঞান](10-gdt-tolerance-stackup-and-product-launch/lesson-10-gdt-tolerance-stackup-thermal-design-and-hardware-certification.md) | [অডিও স্ক্রিপ্ট](10-gdt-tolerance-stackup-and-product-launch/lesson-10-audio-script.txt)
+- **Lesson 11:** [Generative Design, Topology Optimization ও Carbon Fiber Composites — প্রকৃতির হাড়ের মতো অতি হালকা অথচ ইস্পাতের চেয়ে শক্ত যন্ত্রাংশ ডিজাইনের বিজ্ঞান](11-generative-design-topology-optimization-and-composites/lesson-11-generative-design-topology-optimization-and-carbon-fiber-composites.md) | [অডিও স্ক্রিপ্ট](11-generative-design-topology-optimization-and-composites/lesson-11-audio-script.txt)
